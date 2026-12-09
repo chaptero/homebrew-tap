@@ -1,8 +1,8 @@
 cask "drawer" do
-  version "1.4"
-  sha256 "fabce52275051620db66db7b497d60e45aa588a0d9e764550e93a6b283b13778"
+  version "1.5"
+  sha256 "98e82d55b19406a18c87797fdb43e3993dedeb037b7f63f0ed2cde2603f04997"
 
-  url "https://github.com/chaptero/Drawer/releases/download/v1.4/Drawer.dmg"
+  url "https://github.com/chaptero/Drawer/releases/download/v1.5/Drawer.dmg"
   name "Drawer"
   desc "Tuck menu bar icons into a drawer behind a single chevron"
   homepage "https://github.com/chaptero/Drawer"
